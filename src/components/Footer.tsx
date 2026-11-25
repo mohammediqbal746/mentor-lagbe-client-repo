@@ -92,7 +92,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t mt-10 pt-6 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} MentorLagbe. All rights reserved. Built for smarter learning.
+          © 2026 MentorLagbe. All rights reserved. Built for smarter learning.
         </div>
       </div>
     </footer>
