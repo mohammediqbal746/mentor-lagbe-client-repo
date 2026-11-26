@@ -76,7 +76,7 @@ export default function UpdateProfilePage() {
 
     setSaving(true);
     try {
-      await authFetch(`/users/${encodeURIComponent(user.email)}`, {
+      await authFetch(`/users/profile/${user.email}`, {
         method: "PATCH",
         body: JSON.stringify({
           name: name.trim(),
