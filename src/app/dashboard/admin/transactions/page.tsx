@@ -39,7 +39,7 @@ export default function AdminTransactionsPage() {
   const loadPayments = useCallback(async () => {
     try {
       setLoading(true);
-      const data = await authFetch("/payments");
+      const data = await authFetch("/admin/transactions");
       setPayments(Array.isArray(data) ? data : data.payments || []);
     } catch (error) {
       console.error(error);
