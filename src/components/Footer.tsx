@@ -25,7 +25,7 @@ export default function Footer() {
               <a
                 href="https://x.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="X"
                 className="flex h-9 w-9 items-center justify-center rounded-full border bg-background hover:border-primary hover:text-primary transition"
               >
@@ -36,7 +36,7 @@ export default function Footer() {
               <a
                 href="https://facebook.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="flex h-9 w-9 items-center justify-center rounded-full border bg-background hover:border-primary hover:text-primary transition"
               >
@@ -47,7 +47,7 @@ export default function Footer() {
               <a
                 href="https://linkedin.com"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="LinkedIn"
                 className="flex h-9 w-9 items-center justify-center rounded-full border bg-background hover:border-primary hover:text-primary transition"
               >
