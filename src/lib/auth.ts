@@ -7,6 +7,11 @@ const db = client.db("mentorLagbeDB");
 
 export const auth = betterAuth({
   database: mongodbAdapter(db),
+  baseURL: process.env.BETTER_AUTH_URL,
+  trustedOrigins: [
+    "http://localhost:3000",
+    "https://mentor-lagbe-client-site-pink.vercel.app",
+  ],
   emailAndPassword: {
     enabled: true,
     minPasswordLength: 6,
