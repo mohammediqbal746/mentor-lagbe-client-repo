@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MentorLagbe — Smart Tuition & Mentorship Platform
 
-## Getting Started
+MentorLagbe is a full-stack role-based EdTech platform connecting verified Tutors with Students looking for subject-wise tuition batches or 1-on-1 mentorship, moderated by an Admin dashboard.
 
-First, run the development server:
+## Live Site & Repositories
+- **Live Site URL:** (Will be updated right after Vercel deployment)
+- **Server Repository:** https://github.com/mohammediqbal/mentor-lagbe-server-site
+- **Server Repository:** https://github.com/mohammediqbal/mentor-lagbe-client-repo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Test Credentials (Quick Login)
+- **Admin Email:** admin@mentorlagbe.com | **Password:** Admin123!
+- **Tutor Email:** tutor@mentorlagbe.com | **Password:** Tutor123!
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Key Features
+- **Role-Based Dashboards:** Dedicated panels for Students, Tutors, and Admins with reload-safe authentication.
+- **Server-Side Search, Filter & Pagination:** Filter approved tuitions by keyword, subject, class level, and mode (Online/Offline).
+- **Tuition Application & Moderation Workflow:** Tutors post batches (with ImgBB banner upload), Admins approve/reject listings, and Students apply and track status in real time.
+- **Stripe Pro Subscriptions:** One-time Stripe Checkout upgrades for Pro Student ($10) and Pro Tutor ($15) plans with automatic database sync.
+- **Bookmarks & Dark/Light Mode:** Save favorite tuitions (5 for Free, unlimited for Pro) and toggle between dark and light themes.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Tech Stack & NPM Packages
+- **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS, DaisyUI / Shadcn UI, Lucide React, React Hot Toast / Sonner
+- **Backend & Auth:** Node.js, Express.js, MongoDB, BetterAuth, JSON Web Token (JWT), Stripe SDK, ImgBB API
