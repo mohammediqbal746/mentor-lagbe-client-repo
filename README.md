@@ -3,7 +3,7 @@
 MentorLagbe is a full-stack role-based EdTech platform connecting verified Tutors with Students looking for subject-wise tuition batches or 1-on-1 mentorship, moderated by an Admin dashboard.
 
 ## Live Site & Repositories
-- **Live Site URL:** (Will be updated right after Vercel deployment)
+- **Live Server URL:** https://mentor-lagbe-server-lilac.vercel.app
 - **Server Repository:** https://github.com/mohammediqbal/mentor-lagbe-server-site
 - **Server Repository:** https://github.com/mohammediqbal/mentor-lagbe-client-repo
 
