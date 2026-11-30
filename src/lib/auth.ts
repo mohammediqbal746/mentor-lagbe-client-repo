@@ -8,18 +8,12 @@ const globalForMongo = globalThis as unknown as {
   _mongoClient?: MongoClient;
 };
 
-const client =
-  globalForMongo._mongoClient ??
-  new MongoClient(uri, {
-    maxPoolSize: 10,
-    serverSelectionTimeoutMS: 5000,
-    socketTimeoutMS: 45000,
-  });
-
 if (!globalForMongo._mongoClient) {
-  globalForMongo._mongoClient = client;
+  globalForMongo._mongoClient = new MongoClient(uri);
+  globalForMongo._mongoClient.connect().catch(console.error);
 }
 
+const client = globalForMongo._mongoClient;
 const db = client.db("mentorLagbeDB");
 
 export const auth = betterAuth({
